@@ -1,0 +1,8 @@
+﻿"testRun__id","testRun__name","testRun__status","testRun__executionDate","executions__id","executions__testCaseId","executions__testCaseNumber","executions__testCaseName","executions__executedById","executions__executedByName","executions__status","executions__duration","executions__notes","executions__logOutput","summary__total","summary__passed","summary__failed","summary__skipped","summary__duration"
+"2047","Sprint 1 - Online Book Store Manual Run","in-progress","2026-12-18T11:17:37.189Z","exec-0","70095","70095","Test Case 70095","415","Daniyal Awan","passed","0","","","7","4","1","1","0"
+"","","","","exec-1","70102","70102","Test Case 70102","415","Daniyal Awan","skipped","0","","","","","","",""
+"","","","","exec-2","70096","70096","Test Case 70096","415","Daniyal Awan","passed","0","","","","","","",""
+"","","","","exec-3","70103","70103","Test Case 70103","415","Daniyal Awan","failed","0","..","","","","","",""
+"","","","","exec-4","70097","70097","Test Case 70097","415","Daniyal Awan","pending","0","","","","","","",""
+"","","","","exec-5","70161","70161","Test Case 70161","415","Daniyal Awan","passed","0","","","","","","",""
+"","","","","exec-6","70098","70098","Test Case 70098","415","Daniyal Awan","passed","0","","","","","","",""
